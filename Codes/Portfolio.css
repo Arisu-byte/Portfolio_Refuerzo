@@ -195,3 +195,7 @@ section {
     background-color: var(--main-color);
     color: black;
 }
+
+.about {
+    display: flex;
+}
