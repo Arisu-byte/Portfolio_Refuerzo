@@ -253,3 +253,63 @@ section {
     font-size: 7rem;
     margin: 5rem 0;
 }
+
+.hobbies {
+    background-color: var(--bg-color);
+    color: black;
+}
+
+.hobbies h2 {
+    color: var(--text-color);
+}
+
+.hobbiescontainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.hobbiesbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--main-color);
+    height: 600px;
+    border-radius: 3rem;
+    cursor: pointer;
+    border: 5px solid transparent;
+    transition: 0.3s ease-in-out;
+}
+
+.hobbiesbox:hover {
+    background: var(--second-bg-color);
+    color: var(--main-color);
+    border: 5px solid var(--main-color);
+    transform: scale(1.05);
+}
+
+.hobbiesinfo {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+}
+
+.hobbiesinfo h4 {
+    font-size: 4rem;
+    margin: 2rem 0;
+    font-weight: 600;
+}
+
+.hobbiesinfo p {
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.hobbiesinfo i {
+    font-size: 6rem;
+}
