@@ -327,3 +327,13 @@ section {
     margin: 1.5rem 0;
     resize: none;
 }
+
+.music {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--second-bg-color);
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 50px 100px rgba(0, 0, 0, 0.5);
+}
