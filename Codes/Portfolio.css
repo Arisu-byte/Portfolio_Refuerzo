@@ -313,3 +313,7 @@ section {
 .hobbiesinfo i {
     font-size: 6rem;
 }
+
+.contact {
+    background-color: var(--bg-color);
+}
