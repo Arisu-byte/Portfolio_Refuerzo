@@ -235,8 +235,61 @@ section {
 }
 
 /*Skills Section*/
+
 .skills {
-    background-color: var(--bg-color)
+    background-color: var(--second-bg-color);
+}
+
+.skills .content{
+    padding: 40px 0;
+}
+
+.skills .title {
+    font-size: 7rem;
+}
+
+.skills .skills-details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.skills-details .text{
+    width: 50%;
+}
+
+.skills-details p{
+    color: var(--text-color);
+    font-size: 1.8rem;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.skills-details .topic {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.skills-details .boxes{
+    width: 45%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.skills-details .box{
+    width: calc(100% / 2 - 20%);
+    margin: 20px 0;
+}
+
+.skills-details .boxes .topic{
+    font-size: 20px;
+    color: #800020;
+}
+
+.skills-details .boxes .per{
+    font-size: 60px;
+    color: #800020;
 }
 
 /*Hobbies Section*/
