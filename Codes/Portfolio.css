@@ -99,6 +99,8 @@ section {
     padding: 10rem 15%;
 }
 
+
+/*Home Section*/
 .home {
     display: flex;
     align-items: center;
@@ -196,6 +198,7 @@ section {
     color: black;
 }
 
+/*About section*/
 .about {
     display: flex;
     justify-content: center;
@@ -231,6 +234,12 @@ section {
     margin: 3rem 0;
 }
 
+/*Skills Section*/
+.skills {
+    background-color: var(--bg-color)
+}
+
+/*Hobbies Section*/
 .heading {
     text-align: center;
     font-size: 7rem;
