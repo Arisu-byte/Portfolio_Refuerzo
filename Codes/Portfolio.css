@@ -474,3 +474,7 @@ audio::-webkit-media-controls-mute-button {
     margin-top: 40px;
     font-size: 20px;
 }
+
+::-webkit-scrollbar {
+    width: 15px;
+}
