@@ -445,6 +445,10 @@ audio::-webkit-media-controls-mute-button {
     padding: 50px 0;
 }
 
+.footer .socialicons {
+    text-align: center;
+}
+
 .footer ul {
     text-align: center;
     font-size: 1.8rem;
