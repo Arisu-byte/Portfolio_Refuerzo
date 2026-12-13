@@ -1,0 +1,1 @@
+All the commits are in the Codes folder because they are what I originally uploaded but since when I try to deploy my website with just the codes folder it wont upload and I get a 404 Window error, therefor I added the files outside of the folder in order for me to deploy my website, thank you po sir.
